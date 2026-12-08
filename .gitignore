@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# dax_recovery acceptance runtime data and local reports
+.dax-acceptance/
+.dax-bench-*/
+.dax-smoke-*/
+reports/
+*.dax
+*.dax-meta
+
+.dax-test/
+.demo-data/
